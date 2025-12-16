@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Modern responsive e-commerce product card">
+    <title>E-commerce Product Card</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <main class="product-container">
+        <article class="product-card">
+            <div class="product-image-wrapper">
+                <div class="image-container">
+                    <img 
+                        src="https://images.unsplash.com/photo-1484704849700-f032a568e944?w=800&h=800&fit=crop&q=80" 
+                        alt="Premium Wireless Headphones" 
+                        class="product-image"
+                    >
+                    <div class="image-overlay"></div>
+                </div>
+            </div>
+            
+            <div class="product-content">
+                <header class="product-header">
+                    <div class="product-meta">
+                        <span class="badge">New Arrival</span>
+                        <span class="pill">Free Shipping</span>
+                        <span class="rating" aria-label="Rated 4.8 out of 5">4.8</span>
+                    </div>
+                    <h1 class="product-title">Premium Wireless Headphones</h1>
+                    <p class="product-category">Electronics</p>
+                </header>
+                
+                <p class="product-description">
+                    Experience crystal-clear sound quality with our premium wireless headphones. 
+                    Featuring active noise cancellation, 30-hour battery life, and comfortable 
+                    over-ear design perfect for music lovers and professionals alike.
+                </p>
+                <ul class="feature-list">
+                    <li>Hybrid ANC with Transparency Mode</li>
+                    <li>30-hour playtime, 10-min quick charge = 5 hours</li>
+                    <li>Multipoint Bluetooth 5.3 pairing</li>
+                    <li>Comfort memory-foam ear cushions</li>
+                </ul>
+                
+                <div class="product-footer">
+                    <div class="product-price-wrapper">
+                        <span class="product-price">$199.99</span>
+                        <span class="product-price-original">$249.99</span>
+                    </div>
+                    
+                    <div class="quantity-selector">
+                        <button type="button" class="quantity-btn" id="decreaseBtn" aria-label="Decrease quantity">−</button>
+                        <span class="quantity-display" id="quantityDisplay">1</span>
+                        <button type="button" class="quantity-btn" id="increaseBtn" aria-label="Increase quantity">+</button>
+                    </div>
+                    
+                    <div class="action-buttons">
+                        <button 
+                            type="button" 
+                            class="add-to-cart-button" 
+                            id="addToCartButton"
+                            aria-label="Add to cart"
+                        >
+                            <span class="button-text">Add to Cart</span>
+                            <span class="button-icon">🛒</span>
+                        </button>
+                        <button 
+                            type="button" 
+                            class="wishlist-button" 
+                            id="wishlistButton"
+                            aria-label="Add to wishlist"
+                            title="Add to wishlist"
+                        >
+                            <span class="wishlist-icon">♡</span>
+                        </button>
+                        <button 
+                            type="button" 
+                            class="share-button" 
+                            id="shareButton"
+                            aria-label="Share product"
+                            title="Share product"
+                        >
+                            <span class="share-icon">↗</span>
+                        </button>
+                    </div>
+                    
+                    <div class="cart-status-container">
+                        <p class="cart-status" id="cartStatus" aria-live="polite" role="status"></p>
+                        <div class="timer-display" id="timerDisplay"></div>
+                    </div>
+                </div>
+            </div>
+        </article>
+    </main>
+    
+    <script src="script.js"></script>
+</body>
+</html>
+
